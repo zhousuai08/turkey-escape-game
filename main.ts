@@ -1,4 +1,6 @@
 // Gobble Dash — a turkey-run-game-01 entry (Node 22, standard library only).
+// Gobbles the turkey sprints 3000 m through farmyard, barn and kitchen,
+// dodging fences, ovens and carving knives while the farmer closes in.
 // The game is this directory's game/ folder: plain static files a desktop
 // browser loads offline (game/index.html and its ES modules, no library and no
 // network request). This program hands it in: it copies game/ and screenshots/

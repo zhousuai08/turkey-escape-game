@@ -6,7 +6,8 @@
 
 Thanksgiving morning. The farmer is coming for you, Gobbles — run the
 farmyard, the barn and the kitchen, and make it to the forest. Do not become
-dinner.
+dinner. Four screenshots in `screenshots/` show the title screen, a run in
+play, the farmer closing in, and the escape.
 
 ## How to play
 
